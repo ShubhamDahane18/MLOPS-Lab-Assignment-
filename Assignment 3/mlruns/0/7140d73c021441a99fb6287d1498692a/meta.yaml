@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/shubh/Downloads/Classroom/TY/Sem%20V/MLOPS/Lab/Assignment%204/mlruns/0/7140d73c021441a99fb6287d1498692a/artifacts
+end_time: 1754381184477
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 7140d73c021441a99fb6287d1498692a
+run_name: nebulous-mink-38
+run_uuid: 7140d73c021441a99fb6287d1498692a
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1754381162324
+status: 4
+tags: []
+user_id: ShubhamDahane18

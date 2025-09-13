@@ -1,0 +1,14 @@
+aliases: []
+creation_timestamp: 1754381716465
+current_stage: Staging
+description: null
+last_updated_timestamp: 1754381716505
+name: IrisRFModel
+run_id: 384d22f42b5942338c9b542edc5a5a88
+run_link: null
+source: file:///C:/Users/shubh/Downloads/Classroom/TY/Sem%20V/MLOPS/Lab/Assignment%204/mlruns/0/384d22f42b5942338c9b542edc5a5a88/artifacts/iris_model
+status: READY
+status_message: null
+storage_location: file:///C:/Users/shubh/Downloads/Classroom/TY/Sem%20V/MLOPS/Lab/Assignment%204/mlruns/0/384d22f42b5942338c9b542edc5a5a88/artifacts/iris_model
+user_id: null
+version: 2

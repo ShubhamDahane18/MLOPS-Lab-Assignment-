@@ -1,0 +1,21 @@
+artifact_path: iris_model
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.10.0
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.6.1
+mlflow_version: 2.22.0
+model_size_bytes: 174571
+model_uuid: 7744351bff3a4cbc9b40baf4cd5f1f32
+prompts: null
+run_id: 384d22f42b5942338c9b542edc5a5a88
+utc_time_created: '2025-08-05 08:15:09.792290'

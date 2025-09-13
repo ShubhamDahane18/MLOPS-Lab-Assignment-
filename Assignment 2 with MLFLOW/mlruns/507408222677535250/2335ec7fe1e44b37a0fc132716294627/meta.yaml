@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/shubh/Downloads/Classroom/TY/Sem%20V/MLOPS/Lab/Assignment%202%20with%20MLFLOW/mlruns/507408222677535250/2335ec7fe1e44b37a0fc132716294627/artifacts
+end_time: 1757754616550
+entry_point_name: ''
+experiment_id: '507408222677535250'
+lifecycle_stage: active
+run_id: 2335ec7fe1e44b37a0fc132716294627
+run_name: LogisticRegression
+run_uuid: 2335ec7fe1e44b37a0fc132716294627
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757754595586
+status: 3
+tags: []
+user_id: ShubhamDahane18
